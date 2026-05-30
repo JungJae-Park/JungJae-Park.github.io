@@ -1,28 +1,16 @@
 # main links links
 main:
-  - title: "HOME"
-    url: /home/
-    
-  - title: "ABOUT"
-    url: /about/
+  - title: "Home"
+    url: /
 
-  - title: "PUBLICATIONS"
+  - title: "Research"
+    url: /research/
+
+  - title: "Publications"
     url: /publications/
 
-  - title: "Talks"
-    url: /talks/    
-
-  - title: "Teaching"
-    url: /teaching/    
-    
-  - title: "Portfolio"
-    url: /portfolio/
-        
-  - title: "Blog Posts"
-    url: /year-archive/
-    
   - title: "CV"
     url: /cv/
-    
-  - title: "Guide"
-    url: /markdown/
+
+  - title: "Contact"
+    url: /contact/

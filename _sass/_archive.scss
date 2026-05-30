@@ -84,6 +84,230 @@
   }
 }
 
+/*
+   Publications
+   ========================================================================== */
+
+.pub-intro {
+  max-width: 48rem;
+  margin-bottom: 2.25rem;
+  color: mix(#fff, $text-color, 12%);
+  font-size: $type-size-5;
+  line-height: 1.65;
+}
+
+.pub-section {
+  margin-top: 2.5rem;
+
+  h2 {
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.55rem;
+    border-bottom: 1px solid $border-color;
+    color: $darker-gray;
+    font-size: $type-size-3;
+    font-weight: 500;
+  }
+}
+
+.pub-feature {
+  display: grid;
+  gap: 1.25rem;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid $border-color;
+
+  @include breakpoint($medium) {
+    grid-template-columns: minmax(9rem, 13rem) 1fr;
+    gap: 1.75rem;
+  }
+}
+
+.pub-feature__media {
+  align-self: start;
+}
+
+.pub-feature__placeholder {
+  display: flex;
+  min-height: 7.5rem;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+  background:
+    linear-gradient(135deg, rgba($info-color, 0.16), rgba($success-color, 0.12)),
+    $code-background-color;
+  color: mix(#fff, $darker-gray, 18%);
+  font-size: $type-size-6;
+  font-weight: bold;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.pub-feature__body {
+  position: relative;
+
+  h3 {
+    margin: 0 4.25rem 0.45rem 0;
+    border-bottom: 0;
+    color: $darker-gray;
+    font-size: $type-size-4;
+    line-height: 1.35;
+  }
+
+  h3 a {
+    color: $darker-gray;
+    text-decoration: none;
+
+    &:hover {
+      color: $link-color;
+      text-decoration: underline;
+    }
+  }
+
+  p {
+    margin-bottom: 0.35rem;
+    line-height: 1.55;
+  }
+}
+
+.pub-year {
+  position: absolute;
+  top: 0;
+  right: 0;
+  color: mix(#fff, $gray, 25%);
+  font-size: $type-size-4;
+  font-weight: 300;
+}
+
+.pub-authors,
+.pub-venue,
+.pub-list__body p {
+  color: mix(#fff, $text-color, 8%);
+}
+
+.pub-note,
+.pub-legend {
+  color: mix(#fff, $gray, 18%);
+  font-size: $type-size-6;
+}
+
+.pub-badges {
+  margin-top: 0.55rem;
+
+  span,
+  a {
+    display: inline-block;
+    margin: 0 0.35rem 0.35rem 0;
+    padding: 0.18rem 0.5rem;
+    border: 1px solid mix(#fff, $info-color, 28%);
+    border-radius: $border-radius;
+    color: mix(#000, $info-color, 18%);
+    font-size: $type-size-6;
+    font-weight: bold;
+    line-height: 1.35;
+    text-decoration: none;
+  }
+
+  a:hover {
+    background: mix(#fff, $info-color, 28%);
+    color: #fff;
+    text-decoration: none;
+  }
+}
+
+.pub-links {
+  margin-top: 0.75rem;
+
+  a {
+    display: inline-block;
+    margin: 0 0.45rem 0.45rem 0;
+    padding: 0.32rem 0.7rem;
+    border: 1px solid $info-color;
+    border-radius: $border-radius;
+    color: mix(#000, $info-color, 20%);
+    font-size: $type-size-6;
+    font-weight: bold;
+    text-decoration: none;
+
+    &:hover {
+      background: $info-color;
+      color: #fff;
+      text-decoration: none;
+    }
+  }
+}
+
+.pub-year-group {
+  display: grid;
+  gap: 1rem;
+  padding: 1.2rem 0 0.35rem;
+  border-top: 1px solid $border-color;
+
+  @include breakpoint($medium) {
+    grid-template-columns: 5rem 1fr;
+    gap: 1.5rem;
+  }
+
+  > h3 {
+    margin: 0;
+    border-bottom: 0;
+    color: mix(#fff, $gray, 10%);
+    font-size: $type-size-4;
+    font-weight: 300;
+    line-height: 1.2;
+
+    @include breakpoint($medium) {
+      padding-top: 0.1rem;
+      text-align: right;
+    }
+  }
+}
+
+.pub-list {
+  margin: 0;
+  padding-left: 0;
+  list-style: none;
+
+  @include breakpoint($medium) {
+    grid-column: 2;
+  }
+
+  > li {
+    padding: 0 0 1.15rem;
+
+    + li {
+      padding-top: 1.15rem;
+      border-top: 1px solid $border-color;
+    }
+  }
+
+  h3 {
+    margin: 0 0 0.35rem;
+    border-bottom: 0;
+    font-size: $type-size-5;
+    line-height: 1.35;
+  }
+
+  h3 a {
+    color: $darker-gray;
+    text-decoration: none;
+
+    &:hover {
+      color: $link-color;
+      text-decoration: underline;
+    }
+  }
+
+  p {
+    margin-bottom: 0.25rem;
+    line-height: 1.55;
+  }
+}
+
+.pub-empty-section p {
+  color: mix(#fff, $gray, 18%);
+}
+
 
 /*
    List view
