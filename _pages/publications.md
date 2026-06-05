@@ -199,12 +199,45 @@ author_profile: true
   </div>
 </section>
 
-<section class="pub-section pub-empty-section">
-  <h2>Conference Papers</h2>
-  <p>To be added.</p>
+<section class="pub-section">
+  <h2>Selected Conference Papers (International)</h2>
+  <div class="pub-year-group">
+    <h3>2024</h3>
+    <ol class="pub-list">
+      <li>
+        <h3>Monolithic soft wearable robotic interfaces via localized phase-transition of eutectic liquid metal</h3>
+        <p><strong><u>Jung Jae Park</u></strong>, Seung Hwan Ko</p>
+        <p><em>Oral Presentation, MRS Fall Meeting, Boston, MA, USA</em>, Dec. 2024.</p>
+      </li>
+    </ol>
+  </div>
+  <div class="pub-year-group">
+    <h3>2025</h3>
+    <ol class="pub-list">
+      <li>
+        <h3>Laser-sintered liquid metal for cuffless blood pressure monitoring</h3>
+        <p><strong><u>Jung Jae Park</u></strong>, Seung Hwan Ko</p>
+        <p><em>Poster Presentation, IEEE MEMS 2025, Fukuoka, Japan</em>, Jan. 2025.</p>
+      </li>
+    </ol>
+  </div>
 </section>
 
-<section class="pub-section pub-empty-section">
-  <h2>Patents</h2>
-  <p>To be added.</p>
+<section class="pub-section">
+  <h2>Selected Patents (Granted)</h2>
+  <div class="pub-year-group">
+    <h3>Korea</h3>
+    <ol class="pub-list">
+      <li>
+        <h3>Method of fabricating soft electronics with selective laser-sintering...</h3>
+        <p>Yeongju Jung, <strong><u>Jung Jae Park</u></strong>, Seung Hwan Ko et al.</p>
+        <p><em>Granted, 10-2586221-0000, Republic of Korea</em>, 2023.</p>
+      </li>
+      <li>
+        <h3>Soft conductor using liquid metal...</h3>
+        <p>Seung Hwan Ko, <strong><u>Jung Jae Park</u></strong> et al.</p>
+        <p><em>Granted, 10-2441999-0000, Republic of Korea</em>, 2022.</p>
+      </li>
+    </ol>
+  </div>
 </section>
