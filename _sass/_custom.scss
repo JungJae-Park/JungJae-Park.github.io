@@ -1,0 +1,183 @@
+/* ==========================================================================
+   CUSTOM STYLES FOR REDESIGN
+   ========================================================================== */
+
+/* Hero Section */
+.hero-section {
+  text-align: center;
+  padding: 3rem 1rem 4rem;
+  background-color: transparent;
+  
+  .hero-title {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: $darker-gray;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.25rem;
+    color: mix(#fff, $text-color, 20%);
+    margin-bottom: 2rem;
+    line-height: 1.5;
+  }
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  
+  .btn {
+    display: inline-block;
+    border-radius: 4px;
+    padding: 0.8rem 1.5rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s ease-in-out;
+  }
+  
+  .btn--primary {
+    background-color: $info-color;
+    color: #fff;
+    border: 1px solid $info-color;
+    
+    &:hover {
+      background-color: darken($info-color, 10%);
+      border-color: darken($info-color, 10%);
+      text-decoration: none;
+    }
+  }
+  
+  .btn--outline {
+    background-color: transparent;
+    color: $info-color;
+    border: 1px solid $info-color;
+    
+    &:hover {
+      background-color: $info-color;
+      color: #fff;
+      text-decoration: none;
+    }
+  }
+}
+
+.bio-section {
+  max-width: 800px;
+  margin: 0 auto 3rem;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  
+  h2 {
+    font-size: 1.8rem;
+    color: $darker-gray;
+    border-bottom: 1px solid $border-color;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+  }
+}
+
+/* Research Cards */
+.research-intro {
+  font-size: 1.15rem;
+  color: mix(#fff, $text-color, 10%);
+  margin-bottom: 3rem;
+}
+
+.research-grid {
+  display: grid;
+  gap: 2rem;
+  
+  @include breakpoint($medium) {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  }
+}
+
+.research-card {
+  border: 1px solid $border-color;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: #fff;
+  
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+  }
+}
+
+.placeholder-image {
+  background-color: mix(#fff, $info-color, 90%);
+  color: mix(#fff, $info-color, 20%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 2 / 1;
+  padding: 2rem;
+  text-align: center;
+  font-size: 0.9rem;
+  
+  i {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+  }
+}
+
+.research-card-content {
+  padding: 1.5rem;
+  
+  .research-card-title {
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+    color: $darker-gray;
+    border-bottom: none;
+    margin-top: 0;
+  }
+  
+  .research-card-desc {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: $text-color;
+    margin-bottom: 0;
+  }
+}
+
+/* Social Icons in Sidebar - Sleeker Profile */
+.author__urls.social-icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.2rem;
+  padding: 0;
+  list-style: none;
+  justify-content: center; /* Center them under the avatar */
+  
+  li {
+    margin-bottom: 0;
+    
+    a {
+      display: flex;
+      align-items: center;
+      padding: 0.5rem;
+      color: mix(#fff, $text-color, 15%);
+      transition: color 0.2s ease, transform 0.2s ease;
+      text-decoration: none;
+      
+      &:hover {
+        color: $info-color;
+        transform: translateY(-2px);
+      }
+      
+      i {
+        font-size: 1.3rem;
+        margin-right: 0.4rem;
+      }
+    }
+  }
+}
+
+.author__content {
+  text-align: center;
+}
