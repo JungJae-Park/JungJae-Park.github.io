@@ -7,8 +7,5 @@ author_profile: true
 
 {% include base_path %}
 
-Contact
-======
-
-For research inquiries, collaborations, or related opportunities, please use the links in the sidebar.
-
+You can reach me at:
+**Email:** [jungjaep@stanford.edu](mailto:jungjaep@stanford.edu)

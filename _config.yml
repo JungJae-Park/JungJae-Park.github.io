@@ -82,12 +82,12 @@ analytics:
 author:
   name             : "Jung Jae Park"
   avatar           : "profile.png"
-  bio              : "Researcher in flexible electronics, stretchable conductors, and soft human-interactive devices."
-  location         :
-  employer         :
+  bio              : "Postdoctoral Scholar at Stanford University"
+  location         : "Stanford, CA"
+  employer         : "Stanford University"
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=kv_6xeAAAAAJ&hl=en"
-  email            :
+  email            : "jungjaep@stanford.edu"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
