@@ -83,8 +83,8 @@ author:
   name             : "Jung Jae Park"
   avatar           : "profile.png"
   bio              : "Postdoctoral Scholar at Stanford University"
-  location         : "Stanford, CA"
-  employer         : "Stanford University"
+  # location         : "Stanford, CA"
+  # employer         : "Stanford University"
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=kv_6xeAAAAAJ&hl=en"
   email            : "jungjaep@stanford.edu"
@@ -96,13 +96,14 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "JungJae-Park"
+  # github           : "JungJae-Park"
   google_plus      :
   keybase          :
   instagram        :
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         :
+  linkedin         : "your-linkedin-id"
+  stanford_profile : "https://profiles.stanford.edu/your-profile"
   orcid            : 
   pinterest        :
   soundcloud       :
