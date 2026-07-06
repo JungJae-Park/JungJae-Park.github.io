@@ -18,11 +18,12 @@ See more info at https://academicpages.github.io/
 
 ## To run locally (not on GitHub Pages, to serve on your own computer)
 
-1. Clone the repository and made updates as detailed above
-1. Make sure you have ruby-dev, bundler, and nodejs installed: `sudo apt install ruby-dev ruby-bundler nodejs`
-1. Run `bundle clean` to clean up the directory (no need to run `--force`)
-1. Run `bundle install` to install ruby dependencies. If you get errors, delete Gemfile.lock and try again.
-1. Run `bundle exec jekyll liveserve` to generate the HTML and serve it from `localhost:4000` the local server will automatically rebuild and refresh the pages on change.
+This project uses Homebrew Ruby 3.3 locally without changing the system Ruby.
+
+1. Check the project Ruby and Bundler versions: `make ruby-version`
+1. Install ruby dependencies into `vendor/bundle`: `make install`
+1. Build the site: `make build`
+1. Serve the site at `localhost:4000`: `make serve`
 
 # Changelog -- bugfixes and enhancements
 

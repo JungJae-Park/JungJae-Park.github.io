@@ -40,7 +40,10 @@ author_profile: true
         <strong><u>Jung Jae Park</u></strong>, Sangwoo Hong, Yeongju Jung, Phillip Won, Carmel Majidi, Minwoo Kim, Seung Hwan Ko
       </p>
       <p class="pub-venue"><em>Advanced Functional Materials</em>, 2505089, 2025.</p>
-      <p class="pub-badges"><span>Featured on Cover</span></p>
+      <p class="pub-badges">
+        <a href="https://doi.org/10.1002/adfm.71972" target="_blank" rel="noopener">Featured on Cover</a>
+        <a href="https://www.youtube.com/watch?v=pT4Bzdb2HXE" target="_blank" rel="noopener">YTN News (Korean)</a>
+      </p>
     </div>
   </article>
 
@@ -75,7 +78,10 @@ author_profile: true
         <h3><a href="https://doi.org/10.1002/adfm.202505089" target="_blank" rel="noopener">Highly Sensitive Cuffless Blood Pressure Monitoring with Selective Laser-Sintered Liquid Metal Conductors</a></h3>
         <p><strong><u>Jung Jae Park</u></strong>, Sangwoo Hong, Yeongju Jung, Phillip Won, Carmel Majidi, Minwoo Kim, Seung Hwan Ko</p>
         <p><em>Advanced Functional Materials</em>, 2505089, 2025.</p>
-        <p class="pub-badges"><span>Featured on Cover</span></p>
+        <p class="pub-badges">
+          <a href="https://doi.org/10.1002/adfm.71972" target="_blank" rel="noopener">Featured on Cover</a>
+          <a href="https://www.youtube.com/watch?v=pT4Bzdb2HXE" target="_blank" rel="noopener">YTN News (Korean)</a>
+        </p>
       </li>
       <li>
         <h3><a href="https://doi.org/10.1016/j.mattod.2024.11.005" target="_blank" rel="noopener">Monolithically stacked VIA-free liquid metal circuit for stretchable electronics</a></h3>
@@ -107,7 +113,7 @@ author_profile: true
         <h3><a href="https://doi.org/10.1002/adma.202313344" target="_blank" rel="noopener">A Gradient Stiffness-Programmed Circuit Board by Spatially Controlled Phase-Transition of Supercooled Hydrogel for Stretchable Electronics Integration</a></h3>
         <p>Minwoo Kim, Sangwoo Hong, <strong><u>Jung Jae Park</u></strong>, Yeongju Jung, Seok Hwan Choi, Chulmin Cho, Inho Ha, Phillip Won, Carmel Majidi, Seung Hwan Ko</p>
         <p><em>Advanced Materials</em>, 36(25), 2313344, 2024.</p>
-        <p class="pub-badges"><span>Featured on Cover</span></p>
+        <p class="pub-badges"><a href="https://doi.org/10.1002/adma.202470189" target="_blank" rel="noopener">Featured on Cover</a></p>
       </li>
       <li>
         <h3><a href="https://doi.org/10.1002/smll.202405301" target="_blank" rel="noopener">Recent Advances in Nanomaterial-Based Biosignal Sensors</a></h3>
@@ -124,7 +130,10 @@ author_profile: true
         <h3><a href="https://doi.org/10.1002/adfm.202303286" target="_blank" rel="noopener">Liquid Metal based Stretchable Room Temperature Soldering Sticker Patch for Stretchable Electronics Integration</a></h3>
         <p>Minwoo Kim<sup>&dagger;</sup>, <strong><u>Jung Jae Park</u><sup>&dagger;</sup></strong>, Chulmin Cho, Seung Hwan Ko</p>
         <p><em>Advanced Functional Materials</em>, 33(36), 2303286, 2023.</p>
-        <p class="pub-badges"><span>Featured on Cover</span></p>
+        <p class="pub-badges">
+          <a href="https://doi.org/10.1002/adfm.202370214" target="_blank" rel="noopener">Featured on Cover</a>
+          <a href="https://twitter.com/AdvSciNews/status/1662368086383640576?s=20" target="_blank" rel="noopener">Wiley Highlight</a>
+        </p>
       </li>
     </ol>
   </div>
@@ -157,7 +166,7 @@ author_profile: true
         <h3><a href="https://doi.org/10.1002/adma.202002397" target="_blank" rel="noopener">Transparent Soft Actuators/Sensors and Camouflage Skins for Imperceptible Soft Robotics</a></h3>
         <p>Phillip Won, Kyun Kyu Kim, Hyeonseok Kim, <strong><u>Jung Jae Park</u></strong>, Inho Ha, Jaeho Shin, Jinwook Jung, Hyunmin Cho, Jinhyeong Kwon, Habeom Lee, Seung Hwan Ko</p>
         <p><em>Advanced Materials</em>, 33(19), 2002397, 2021.</p>
-        <p class="pub-badges"><span>Featured on Cover</span></p>
+        <p class="pub-badges"><a href="https://doi.org/10.1002/adma.202170147" target="_blank" rel="noopener">Featured on Cover</a></p>
       </li>
     </ol>
   </div>
@@ -187,7 +196,7 @@ author_profile: true
         <p><em>Nano Letters</em>, 19(9), 6087-6096, 2019.</p>
         <p class="pub-badges">
           <span>ACS Editor's Choice</span>
-          <a href="https://www.youtube.com/watch?v=7uHvXaT_KeY" target="_blank" rel="noopener">Media</a>
+          <a href="https://www.youtube.com/watch?v=7uHvXaT_KeY" target="_blank" rel="noopener">Arirang TV</a>
         </p>
       </li>
       <li>
@@ -200,43 +209,88 @@ author_profile: true
 </section>
 
 <section class="pub-section">
-  <h2>Selected Conference Papers (International)</h2>
-  <div class="pub-year-group">
-    <h3>2024</h3>
-    <ol class="pub-list">
-      <li>
-        <h3>Monolithic soft wearable robotic interfaces via localized phase-transition of eutectic liquid metal</h3>
-        <p><strong><u>Jung Jae Park</u></strong>, Seung Hwan Ko</p>
-        <p><em>Oral Presentation, MRS Fall Meeting, Boston, MA, USA</em>, Dec. 2024.</p>
-      </li>
-    </ol>
-  </div>
+  <h2>International Conferences</h2>
   <div class="pub-year-group">
     <h3>2025</h3>
     <ol class="pub-list">
       <li>
-        <h3>Laser-sintered liquid metal for cuffless blood pressure monitoring</h3>
-        <p><strong><u>Jung Jae Park</u></strong>, Seung Hwan Ko</p>
-        <p><em>Poster Presentation, IEEE MEMS 2025, Fukuoka, Japan</em>, Jan. 2025.</p>
+        <h3>Laser-Patterned Liquid Metal and Its Applications for Stretchable Electronics</h3>
+        <p><strong><u>Jung Jae Park</u></strong>, Youngseok Lee, Hongchan Kim, Seung Hwan Ko</p>
+        <p><em>The 1st A3 Nano &amp; Thermal Energy Engineering Workshop, Tokyo, Japan</em>, 2025.</p>
+      </li>
+      <li>
+        <h3>Active Control/Change of Material Properties by Thermal Methods</h3>
+        <p><strong><u>Jung Jae Park</u></strong>, Youngseok Lee, Hongchan Kim, Seung Hwan Ko</p>
+        <p><em>The 1st A3 Nano &amp; Thermal Energy Engineering Workshop, Tokyo, Japan</em>, 2025.</p>
+      </li>
+    </ol>
+  </div>
+  <div class="pub-year-group">
+    <h3>2024</h3>
+    <ol class="pub-list">
+      <li>
+        <h3>Phase Change Materials Application in VR, Soft Robotics and Smart Window</h3>
+        <p>Seung Hwan Ko, Yeongju Jung, <strong><u>Jung Jae Park</u></strong>, Minwoo Kim</p>
+        <p><em>2024 Materials Research Society (MRS) Fall, Boston, USA</em>, 2024.</p>
+      </li>
+    </ol>
+  </div>
+  <div class="pub-year-group">
+    <h3>2023</h3>
+    <ol class="pub-list">
+      <li>
+        <h3>Stretchable Electronics Fabrication based on Substrateless Eutectic Gallium Indium and Metal Nanowires</h3>
+        <p><strong><u>Jung Jae Park</u></strong>, Minwoo Kim, Seung Hwan Ko</p>
+        <p><em>2023 Advanced Epitaxy for Freestanding Membranes and 2D Materials (2023 AEFM), Seoul, South Korea</em>, 2023.</p>
       </li>
     </ol>
   </div>
 </section>
 
 <section class="pub-section">
-  <h2>Selected Patents (Granted)</h2>
+  <h2>Patents</h2>
+  <div class="pub-year-group">
+    <h3>United States</h3>
+    <ol class="pub-list">
+      <li>
+        <h3>Blood pressure measuring device and wearable system including the same</h3>
+        <p>Seung Hwan Ko, Minwoo Kim, <strong><u>Jung Jae Park</u></strong>, Sangwoo Hong</p>
+        <p><em>U.S. Patent Application No. 19/685,243, Filed in 2026.</em></p>
+      </li>
+    </ol>
+  </div>
   <div class="pub-year-group">
     <h3>Korea</h3>
     <ol class="pub-list">
       <li>
-        <h3>Method of fabricating soft electronics with selective laser-sintering...</h3>
-        <p>Yeongju Jung, <strong><u>Jung Jae Park</u></strong>, Seung Hwan Ko et al.</p>
-        <p><em>Granted, 10-2586221-0000, Republic of Korea</em>, 2023.</p>
+        <h3>Soldering stretchable conductive sticker, method of manufacturing thereof, and circuit using the same</h3>
+        <p>Seung Hwan Ko, Minwoo Kim, <strong><u>Jung Jae Park</u></strong></p>
+        <p><em>Korean Patent No. 10-2856541, Granted in 2025.</em></p>
       </li>
       <li>
-        <h3>Soft conductor using liquid metal...</h3>
-        <p>Seung Hwan Ko, <strong><u>Jung Jae Park</u></strong> et al.</p>
-        <p><em>Granted, 10-2441999-0000, Republic of Korea</em>, 2022.</p>
+        <h3>Wearable robot and interaction force measurement wearable system including the same</h3>
+        <p>Jae Kwan Ryu, Hoe Jin Kim, <strong><u>Jung Jae Park</u></strong></p>
+        <p><em>Korean Patent No. 10-2690570, Granted in 2024.</em></p>
+      </li>
+      <li>
+        <h3>Method and Apparatus for Estimating Joint Torque According to Sensor Position Change</h3>
+        <p>Jae Kwan Ryu, <strong><u>Jung Jae Park</u></strong>, Kyeong Ha Lee, Jung Kim, Seulki Kyeong, Hwa-young Jeong</p>
+        <p><em>Korean Patent No. 10-2489646, Granted in 2023.</em></p>
+      </li>
+      <li>
+        <h3>Wearable Monitoring System</h3>
+        <p>Jae Kwan Ryu, <strong><u>Jung Jae Park</u></strong></p>
+        <p><em>Korean Patent No. 10-2489647, Granted in 2023.</em></p>
+      </li>
+      <li>
+        <h3>Knee joint motion measurement system</h3>
+        <p>Jae Kwan Ryu, <strong><u>Jung Jae Park</u></strong>, Joonbum Bae, Suin Kim</p>
+        <p><em>Korean Patent No. 10-2571008, Granted in 2023.</em></p>
+      </li>
+      <li>
+        <h3>Ankle joint motion measurement system</h3>
+        <p>Jae Kwan Ryu, <strong><u>Jung Jae Park</u></strong>, Joonbum Bae, Suin Kim</p>
+        <p><em>Korean Patent No. 10-2021-0091584, Filed in 2021.</em></p>
       </li>
     </ol>
   </div>

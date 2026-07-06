@@ -17,7 +17,6 @@ redirect_from:
   <div class="hero-buttons">
     <a href="{{ base_path }}/research/" class="btn btn--primary">View Research</a>
     <a href="{{ base_path }}/publications/" class="btn btn--outline">Read Publications</a>
-    <a href="{{ base_path }}/files/Jung_Jae_Park_CV.pdf" class="btn btn--outline" target="_blank" rel="noopener">Download CV</a>
   </div>
 </div>
 

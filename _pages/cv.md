@@ -97,28 +97,13 @@ redirect_from:
 </section>
 
 <section class="cv-section cv-awards">
-  <h2>Honors &amp; Awards</h2>
-
-  <div class="cv-entry">
-    <div class="cv-entry__date">2026</div>
-    <div class="cv-entry__body">
-      <h3>BK21 Outstanding Research Fellowship <span>Seoul National University</span></h3>
-    </div>
-  </div>
-
-  <div class="cv-entry">
-    <div class="cv-entry__date">2025</div>
-    <div class="cv-entry__body">
-      <h3>SNU Foundation Scholarship <span>Seoul National University Foundation</span></h3>
-      <p class="cv-award__badge">Granted to the <strong>top 5</strong> graduate students in the College of Engineering</p>
-    </div>
-  </div>
+  <h2>Research Fellowships &amp; Grants</h2>
 
   <div class="cv-entry">
     <div class="cv-entry__date">2024-2026</div>
     <div class="cv-entry__body">
       <h3>Presidential Science Scholarship for Graduate Students <span>Korea Student Aid Foundation</span></h3>
-      <p class="cv-award__badge">Awarded to <strong>70 outstanding Ph.D. students nationwide</strong> (<strong>top 5 in Mechanical Engineering</strong>)</p>
+      <p class="cv-award__badge">Awarded to <strong>70 outstanding Ph.D. students in South Korea</strong> (<strong>top 5 in Mechanical Engineering</strong>)</p>
     </div>
   </div>
 
@@ -135,6 +120,25 @@ redirect_from:
     <div class="cv-entry__body">
       <h3>AI Young Researcher Fellowship <span>AI Institute of Seoul National University</span></h3>
       <p class="cv-award__badge">Recognized among the <strong>top 10 students</strong> for excellence in AI-integrated research</p>
+    </div>
+  </div>
+</section>
+
+<section class="cv-section cv-awards">
+  <h2>Honors &amp; Awards</h2>
+
+  <div class="cv-entry">
+    <div class="cv-entry__date">2026</div>
+    <div class="cv-entry__body">
+      <h3>BK21 Outstanding Research Fellowship <span>Seoul National University</span></h3>
+    </div>
+  </div>
+
+  <div class="cv-entry">
+    <div class="cv-entry__date">2025</div>
+    <div class="cv-entry__body">
+      <h3>SNU Foundation Scholarship <span>Seoul National University Foundation</span></h3>
+      <p class="cv-award__badge">Granted to the <strong>top 5</strong> graduate students in the College of Engineering</p>
     </div>
   </div>
 
@@ -186,32 +190,6 @@ redirect_from:
     <div class="cv-entry__body">
       <h3>Best Mission Award, 2nd Place <span>UNISEC and AeroPAC</span></h3>
       <p class="cv-award__badge">Recognized for <strong>outstanding mission performance</strong> in the ARLISS competition</p>
-    </div>
-  </div>
-</section>
-
-<section class="cv-section">
-  <h2>Skills</h2>
-
-  <div class="cv-skills">
-    <div class="cv-skill">
-      <h3>Materials</h3>
-      <p>Metal and metal oxide nanomaterials, liquid metals, conducting polymers, hydrogels</p>
-    </div>
-
-    <div class="cv-skill">
-      <h3>Fabrication</h3>
-      <p>Laser micro/nano-processing, inkjet printing, soft electronic device fabrication</p>
-    </div>
-
-    <div class="cv-skill">
-      <h3>Analysis &amp; Simulation</h3>
-      <p>MATLAB, Python, COMSOL Multiphysics</p>
-    </div>
-
-    <div class="cv-skill">
-      <h3>System Integration</h3>
-      <p>Arduino, Python, C/C++, embedded systems</p>
     </div>
   </div>
 </section>
